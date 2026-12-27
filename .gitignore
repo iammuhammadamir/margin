@@ -1,0 +1,23 @@
+.build/
+.swiftpm/
+.DS_Store
+dist/
+client_secret*.json
+GoogleClient.json
+agent/.venv/
+__pycache__/
+
+# Local configuration, signing material and notebook data
+.env
+.env.*
+*.keychain-db
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+credentials*.json
+token.json
+Pads*.json
+Notebook/Library/
+*.app/

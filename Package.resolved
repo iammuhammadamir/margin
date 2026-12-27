@@ -1,0 +1,15 @@
+{
+  "originHash" : "36db00a9cb743c2c1d2010c5c45fc6ea270f60e9275b9173a52b94631cfc89ee",
+  "pins" : [
+    {
+      "identity" : "appauth-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/openid/AppAuth-iOS.git",
+      "state" : {
+        "revision" : "4f9e72bbebe597420d014e4a24ea154bc45adb77",
+        "version" : "3.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
