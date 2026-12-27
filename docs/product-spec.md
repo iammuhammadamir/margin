@@ -15,7 +15,7 @@ For example, while waiting on a build, you might write two lines in the Sync pad
 > Offline edits are safe. The badge still says “syncing” because the retry never finishes.  
 > Next time, turn off Wi-Fi halfway through an upload and watch the badge.
 
-You switch to another project. Tomorrow, those lines should be enough to resume without rereading the agent conversation. A journal entry, a question, or a single unfinished phrase is equally valid. No required template.
+You switch to another project. When you switch back, those lines should be enough to resume without rereading the agent conversation. A journal entry, a question, or a single unfinished phrase is equally valid. No required template.
 
 ## First trial
 
@@ -70,7 +70,7 @@ Offer **Archive pad** for written pads and **Close empty pad** for empty ones. P
 
 Treat “safe to close” and “worth finding again” as separate decisions. Autosave handles the first. **Keep** handles the second.
 
-Imagine the pad contains a test command, a rough next prompt, and the line “Show the last successful sync time when offline.” Select that line and press ⌘Return. The idea now has its own copy. The command and prompt stay on the pad. Tomorrow, search for “offline” to find the idea even if the entire pad has since been erased.
+Imagine the pad contains a test command, a rough next prompt, and the line “Show the last successful sync time when offline.” Select that line and press ⌘Return. The idea now has its own copy. The command and prompt stay on the pad. Later, search for “offline” to find the idea even if the entire pad has since been erased.
 
 | Action | Proposed behavior |
 | --- | --- |
