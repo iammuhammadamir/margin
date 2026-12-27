@@ -9,7 +9,7 @@ version="$(git show HEAD:scripts/build.sh | sed -n 's|.*ShortVersionString</key>
 test -n "$version"
 root="$tmp/Margin-$version"
 mkdir -p "$root/AppAuth-iOS"
-git archive HEAD Package.swift Package.resolved Sources Tests scripts | tar -xf - -C "$root"
+git archive HEAD LICENSE Package.swift Package.resolved Sources Tests scripts | tar -xf - -C "$root"
 revision="$(python3 -c 'import json,sys; print(next(p["state"]["revision"] for p in json.load(open(sys.argv[1]))["pins"] if p["identity"]=="appauth-ios"))' "$root/Package.resolved")"
 git -C .build/checkouts/AppAuth-iOS archive "$revision" Package.swift Sources LICENSE | tar -xf - -C "$root/AppAuth-iOS"
 archive="dist/Margin-$version.tar.gz"
