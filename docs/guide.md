@@ -4,7 +4,7 @@
 
 **Upgrading from Relay?** Quit Relay before opening Margin for the first time. Both builds use the same notebook, preferences, Google Drive backups, Keychain service and signing identity. Keep the existing `~/Library/Application Support/Relay/` directory in place.
 
-Open `dist/Margin.app` once per login. Margin stays available in the background without a Dock or menu bar icon. Press **⌘;** to show or hide it. If the shortcut is taken, choose another when Margin opens.
+Run `margin` once per login, or open `dist/Margin.app` for a manual build. Margin stays available in the background without a Dock or menu bar icon. Press **⌘;** to show or hide it. If the shortcut is taken, choose another when Margin opens.
 
 ## Keyboard shortcuts
 
@@ -101,7 +101,7 @@ Margin displays headings, bold, lists and highlights in both pads and saved note
 
 ## Google Drive backup
 
-For builds from this repository, [configure your own Google Desktop OAuth client](drive-backup.md#one-time-developer-setup) first. Open **⋯ → Cloud Backup** to sign in, back up now, or review and restore a copy. Margin backs up changed notebooks daily while running and keeps the latest three copies. See [setup, recovery, and limits](drive-backup.md).
+Homebrew includes Google sign-in. For manual builds from Git, [configure your own Google Desktop OAuth client](drive-backup.md#one-time-developer-setup) first. Open **⋯ → Cloud Backup** to sign in, back up now, or review and restore a copy. Margin backs up changed notebooks daily while running and keeps the latest three copies. See [setup, recovery, and limits](drive-backup.md).
 
 ## Local storage
 
@@ -123,7 +123,3 @@ See [the product spec](product-spec.md) for the design and trial criteria.
 ## Local agent access
 
 Choose **… → Agent Access** on a pad to share it with Claude Code and Codex. All pads start private. See [setup, permissions and examples](agents.md).
-
-## Packaging a disk image
-
-Run `scripts/package-dmg.sh` on macOS with uv installed. It builds for Apple silicon and Intel, strips local debug paths, excludes Google client configuration, and signs with your local development identity. The script creates `dist/Margin.dmg` and a SHA-256 checksum. It does not perform Apple Developer ID signing or notarization.

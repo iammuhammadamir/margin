@@ -15,7 +15,7 @@ Permissions follow the pad through renames. Parking hides it until resumed. Rest
 
 ## Setup on another Mac
 
-Build the signed app with `scripts/build.sh`. Install uv and use these commands from the project root. Keep this folder in place because clients launch the adapter by absolute path.
+Install and run Margin via [Homebrew](../README.md#install) or build with `scripts/build.sh`. Clone the repository for the adapter. Install uv and use these commands from the project root. Keep this folder in place because clients launch the adapter by absolute path.
 
 ```sh
 uv sync --project agent --frozen

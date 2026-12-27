@@ -2,9 +2,7 @@
 
 [![Margin — A notebook for the time between prompts.](docs/media/margin.png)](#demo)
 
-**[Download Margin for Mac](https://github.com/iammuhammadamir/margin/releases/latest/download/Margin.dmg)** · macOS 14+ · Apple silicon and Intel
-
-This build is locally signed and hasn’t been notarized by Apple. [Read the first-launch instructions](#install) before opening it.
+**[Install with Homebrew](#install)** · macOS 14+ · Apple silicon and Intel
 
 [Watch the demo](#demo) · [Download MP4 with sound](https://raw.githubusercontent.com/iammuhammadamir/margin/main/docs/media/margin.mp4) · [Keyboard shortcuts](docs/guide.md#keyboard-shortcuts)
 
@@ -30,9 +28,16 @@ The demo uses a simulated Claude Code session and sample notes. Margin works alo
 
 ## Install
 
-1. Open [Margin.dmg](https://github.com/iammuhammadamir/margin/releases/latest/download/Margin.dmg) and drag Margin into Applications.
-2. Eject the disk image and open Margin from Applications. If macOS says it can’t verify the developer, review [Apple’s first-launch guidance](https://support.apple.com/en-us/102445). Only if you trust the download, use **System Settings → Privacy & Security → Open Anyway** for Margin.
-3. Press **⌘;** to show or hide your pads. Launch Margin once per login. It runs without a Dock or menu bar icon.
+You’ll need [Homebrew](https://brew.sh/) and Swift 5.10 or newer from Xcode or its Command Line Tools. Quit any running copy of Margin first.
+
+```sh
+brew install iammuhammadamir/tap/margin
+margin
+```
+
+Homebrew compiles Margin from source. The first `margin` command signs a copy locally and opens `~/Applications/Margin.app`. Launch it once per login. Press **⌘;** to show or hide your pads. Margin runs without a Dock or menu bar icon.
+
+To update, quit Margin and run `brew upgrade iammuhammadamir/tap/margin && margin`. To uninstall, quit Margin, run `brew uninstall margin` and remove `~/Applications/Margin.app`. Your notes stay on your Mac.
 
 **Optional Accessibility access** lets Margin fit other windows into the left 70% of the screen and restore them when you hide the notebook. Without it, Margin stays pinned over your windows. [How Dock Mode works](docs/guide.md#dock-mode)
 
@@ -47,7 +52,7 @@ The demo uses a simulated Claude Code session and sample notes. Margin works alo
 | Save a decision | Select it and press **⌘Return**. Find the copy later with **⌘K**. |
 | Set a project aside | Press **⌘P** to park the pad. Bring it back from the tray when you’re ready. |
 
-## Build for Mac
+## Build manually
 
 To build from source, you’ll need macOS 14 or later, Git, and Swift 5.10 or later from Xcode or its Command Line Tools.
 
@@ -58,13 +63,13 @@ cd margin
 open dist/Margin.app
 ```
 
-The first build downloads AppAuth-iOS and creates a [local signing identity](docs/guide.md#development).
+The first build downloads AppAuth-iOS and creates a [local signing identity](docs/guide.md#development). For Drive backup in a manual Git checkout, [configure a desktop client](docs/drive-backup.md#one-time-developer-setup).
 
 ## Your notes
 
 Margin works offline without an account. Drafts autosave locally, and Library copies are Markdown files. The [notebook folder](docs/guide.md#local-storage) contains plain text.
 
-- **[Google Drive backup](docs/drive-backup.md)** keeps the latest three snapshots for recovery or a move to another Mac. The DMG and source builds need your own Google Desktop OAuth client. Backups run daily or on demand and don’t merge changes between Macs.
+- **[Google Drive backup](docs/drive-backup.md)** keeps the latest three snapshots for recovery or a move to another Mac. Homebrew includes the Google client. Choose **⋯ → Cloud Backup → Sign in with Google** to use your own Drive. Backups run daily or on demand and don’t merge changes between Macs.
 - **[Claude Code and Codex](docs/agents.md)** can read, append to, or edit individual pads through a local MCP server. Agent access is off by default. Shared text may reach the agent’s model provider.
 
 [Full guide](docs/guide.md) · [Design notes](docs/product-spec.md) · [Privacy](https://iammuhammadamir.github.io/margin-notebook/privacy.html)
