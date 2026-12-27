@@ -1,0 +1,36 @@
+#!/bin/bash
+set -euo pipefail
+export PATH=/usr/bin:/bin:/usr/sbin:/sbin
+base="$(cd "$(dirname "$0")" && pwd -P)"
+source_app="$base/Margin.app"
+target="$HOME/Applications/Margin.app"
+receipt=Contents/Resources/HomebrewReceipt
+if [[ -e "$target" || -L "$target" ]]; then
+    if [[ -L "$target" || ! -f "$target/$receipt" ]]; then
+        echo "Move the existing $target aside before installing Margin." >&2
+        exit 1
+    fi
+fi
+if ! cmp -s "$source_app/$receipt" "$target/$receipt"; then
+    if pgrep -x Margin >/dev/null; then
+        echo "Quit Margin, then run margin again to finish installation." >&2
+        exit 1
+    fi
+    mkdir -p "$HOME/Applications"
+    stage="$(mktemp -d "$HOME/Applications/.margin.XXXXXX")"
+    trap 'rm -rf "$stage"' EXIT
+    ditto "$source_app" "$stage/Margin.app"
+    chmod -R u+w "$stage/Margin.app"
+    "$base/sign-local.sh" "$stage/Margin.app"
+    "$base/verify-signing.sh" "$stage/Margin.app"
+    if [[ -d "$target" ]]; then
+        "$base/verify-signing.sh" "$target"
+        mv "$target" "$stage/previous.app"
+    fi
+    if ! mv "$stage/Margin.app" "$target"; then
+        trap - EXIT
+        echo "Installation failed. Recover the previous copy from $stage." >&2
+        exit 1
+    fi
+fi
+if [[ "${1:-}" != --install-only ]]; then open "$target"; fi
