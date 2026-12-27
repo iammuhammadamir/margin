@@ -72,4 +72,4 @@ Margin works offline without an account. Drafts autosave locally, and Library co
 - **[Google Drive backup](docs/drive-backup.md)** keeps the latest three snapshots for recovery or a move to another Mac. Homebrew includes the Google client. Choose **⋯ → Cloud Backup → Sign in with Google** to use your own Drive. Backups run daily or on demand and don’t merge changes between Macs.
 - **[Claude Code and Codex](docs/agents.md)** can read, append to, or edit individual pads through a local MCP server. Agent access is off by default. Shared text may reach the agent’s model provider.
 
-[Full guide](docs/guide.md) · [Design notes](docs/product-spec.md) · [Privacy](https://iammuhammadamir.github.io/margin-notebook/privacy.html)
+[Full guide](docs/guide.md) · [Design notes](docs/product-spec.md) · [Website](https://iammuhammadamir.github.io/margin/) · [Privacy](https://iammuhammadamir.github.io/margin/privacy.html) · [Terms](https://iammuhammadamir.github.io/margin/terms.html)

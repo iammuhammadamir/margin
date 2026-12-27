@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Margin — Personal notebook for macOS</title>
+<style>
+:root{--paper:#fbfaf6;--ink:#212a27;--muted:#54605c;--green:#176c53;--line:#d6dfd7}
+@media(prefers-color-scheme:dark){:root{--paper:#191d1c;--ink:#eff1ec;--muted:#b8c3bd;--green:#81d9b8;--line:#3b4943}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:740px;padding:0 6vw;margin:auto;box-sizing:content-box}
+header,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;padding:25px 0}
+header{border-bottom:1px solid var(--line);justify-content:space-between;font-size:15px;color:var(--muted)}
+header a{font-weight:650;letter-spacing:-.04em;font-size:22px;color:var(--ink);display:flex;align-items:center;gap:12px;text-decoration:none}
+header a::before{content:"";width:24px;height:28px;border:2px solid var(--green);border-radius:6px;background:linear-gradient(90deg,transparent 65%,var(--green) 65% 73%,transparent 73%)}
+a{color:var(--green);text-underline-offset:4px}
+main{margin:clamp(36px,8vw,85px) 0}
+h1,h2{line-height:1.08;letter-spacing:-.035em;font-weight:500;font-family:Georgia,serif;text-wrap:balance}
+h1{font-size:clamp(42px,7vw,70px);margin:0 0 25px}
+h2{font-size:29px;margin:38px 0 10px}
+p{margin:10px 0;color:var(--muted)}
+.lead{font-size:clamp(19px,3vw,23px);color:var(--ink)}
+aside{padding:4px 0 4px 22px;border-left:3px solid var(--green);margin:36px 0}
+kbd{font:inherit;padding:1px 6px;border:1px solid var(--line);border-radius:6px;white-space:nowrap}
+footer{border-top:1px solid var(--line);font-size:15px}
+</style>
+</head>
+<body>
+<header><a href="https://iammuhammadamir.github.io/margin/">Margin</a><span>Personal notebook for macOS</span></header>
+<main>
+<h1>Pick up where you left off.</h1>
+<p class="lead">Margin is a small notebook that opens beside your work. Write down what you just tried, what you learned and what to do next.</p>
+<aside><p>Press <kbd>⌘ ;</kbd> to open Margin on the right. Press it again to hide your notebook and restore your windows.</p></aside>
+<p><a href="https://github.com/iammuhammadamir/margin#install"><strong>Install with Homebrew</strong></a> · macOS 14 or later</p>
+<h2>A pad for each project</h2>
+<p>Switch between projects without losing your place. Fold a section, check off a task or keep a page in your library. Your notes save on your Mac and work offline.</p>
+<h2>Optional Google Drive backup</h2>
+<p>Connect Google Drive in Cloud Backup to keep up to three recent copies in a private app folder. Margin checks for changes daily while running. You can also back up on demand and review a copy before restoring on a new Mac.</p>
+<p>Margin is a personal project, formerly called Relay. <a href="https://github.com/iammuhammadamir/margin">View the source on GitHub</a>.</p>
+</main>
+<footer><a href="https://iammuhammadamir.github.io/margin/">Home</a><a href="https://iammuhammadamir.github.io/margin/privacy.html">Privacy Policy</a><a href="https://iammuhammadamir.github.io/margin/terms.html">Terms of Service</a></footer>
+</body>
+</html>

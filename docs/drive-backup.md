@@ -24,7 +24,7 @@ Restoring replaces this Mac’s notebook. Margin validates the copy, stages it o
 
 ## One-time developer setup
 
-The [Margin homepage](https://iammuhammadamir.github.io/margin-notebook/), [privacy policy](https://iammuhammadamir.github.io/margin-notebook/privacy.html) and [terms](https://iammuhammadamir.github.io/margin-notebook/terms.html) live in a separate public repository. Keep their URLs consistent with Google Auth Platform → Branding and Cloud Backup. After publishing a previously tested OAuth client, use **Account → Sign in again…** once to request a fresh production authorization.
+The [Margin homepage](https://iammuhammadamir.github.io/margin/), [privacy policy](https://iammuhammadamir.github.io/margin/privacy.html) and [terms](https://iammuhammadamir.github.io/margin/terms.html) are published by GitHub Pages from the `docs/` directory on `main`. Keep their URLs consistent with Google Auth Platform → Branding and Cloud Backup. After publishing a previously tested OAuth client, use **Account → Sign in again…** once to request a fresh production authorization.
 
 1. Use a dedicated Google Cloud project or one reserved for Margin. Enable the Google Drive API. No storage subscription or server is required if the account has enough free space.
 2. In Google Auth Platform, set up the consent screen for Margin. Use the non-sensitive [Drive app data scope](https://developers.google.com/workspace/drive/api/guides/appdata) `https://www.googleapis.com/auth/drive.appdata`. During testing, add your account to the test users. External apps left in Testing normally receive [seven-day refresh tokens](https://developers.google.com/identity/protocols/oauth2#expiration). Use production status for long-lived access when ready.

@@ -32,8 +32,8 @@ struct BackupView: View {
                 }
                 if backup.preview == nil {
                     HStack(spacing: 16) {
-                        Link("Privacy Policy", destination: URL(string: "https://iammuhammadamir.github.io/margin-notebook/privacy.html")!)
-                        Link("Terms of Service", destination: URL(string: "https://iammuhammadamir.github.io/margin-notebook/terms.html")!)
+                        Link("Privacy Policy", destination: URL(string: "https://iammuhammadamir.github.io/margin/privacy.html")!)
+                        Link("Terms of Service", destination: URL(string: "https://iammuhammadamir.github.io/margin/terms.html")!)
                     }.font(.caption)
                 }
             }

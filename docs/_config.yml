@@ -1,0 +1,4 @@
+# Serve the product pages only. The Markdown guides and demo live on GitHub.
+exclude:
+  - "*.md"
+  - media/

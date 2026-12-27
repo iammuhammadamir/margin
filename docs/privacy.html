@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy Policy — Margin</title>
+<style>
+:root{--paper:#fbfaf6;--ink:#212a27;--muted:#54605c;--green:#176c53;--line:#d6dfd7}
+@media(prefers-color-scheme:dark){:root{--paper:#191d1c;--ink:#eff1ec;--muted:#b8c3bd;--green:#81d9b8;--line:#3b4943}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:740px;padding:0 6vw;margin:auto;box-sizing:content-box}
+header,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;padding:25px 0}
+header{border-bottom:1px solid var(--line);justify-content:space-between;font-size:15px;color:var(--muted)}
+header a{font-weight:650;letter-spacing:-.04em;font-size:22px;color:var(--ink);display:flex;align-items:center;gap:12px;text-decoration:none}
+header a::before{content:"";width:24px;height:28px;border:2px solid var(--green);border-radius:6px;background:linear-gradient(90deg,transparent 65%,var(--green) 65% 73%,transparent 73%)}
+a{color:var(--green);text-underline-offset:4px}
+main{margin:clamp(36px,8vw,85px) 0}
+h1,h2{line-height:1.08;letter-spacing:-.035em;font-weight:500;font-family:Georgia,serif;text-wrap:balance}
+h1{font-size:clamp(42px,7vw,70px);margin:0 0 25px}
+h2{font-size:29px;margin:38px 0 10px}
+p{margin:10px 0;color:var(--muted)}
+.lead{font-size:clamp(19px,3vw,23px);color:var(--ink)}
+aside{padding:4px 0 4px 22px;border-left:3px solid var(--green);margin:36px 0}
+kbd{font:inherit;padding:1px 6px;border:1px solid var(--line);border-radius:6px;white-space:nowrap}
+footer{border-top:1px solid var(--line);font-size:15px}
+</style>
+</head>
+<body>
+<header><a href="https://iammuhammadamir.github.io/margin/">Margin</a><span>Personal notebook for macOS</span></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="lead">Margin saves your notebook on your Mac. Google Drive backup and agent access are optional.</p>
+<h2>On your Mac</h2>
+<p>Your pads, library and writing preferences stay on your device until you change or delete them. The notebook files are readable by anyone with access to those files. A restore keeps a separate local copy of the previous notebook. Remove local files and any safety copies yourself when you no longer need them.</p>
+<p>Dock Mode can use macOS Accessibility permission to read and adjust window positions and sizes. Margin does not include other apps’ window information in notebook backups.</p>
+<h2>What Google Drive access allows</h2>
+<p>When you connect Google, Margin reads your account email to identify the connected account and stores it in local preferences. The sign-in credentials issued by Google are stored in your Mac’s login Keychain. Margin requests access only to its own hidden app data folder in Drive. It lists, creates, downloads, verifies and deletes backup files there for backup and recovery.</p>
+<p>Backups contain your notebook, including parked pads, saved notes, archives, folders, formatting, dates and selected settings such as your shortcut. The app sends copies directly to Google Drive without adding its own end-to-end encryption. Account credentials are excluded from these copies.</p>
+<h2>Optional agent access</h2>
+<p>Agent access starts off for every pad. If you enable it under <strong>⋯ → Agent Access</strong>, local clients such as Claude Code or Codex can read that pad through Margin’s Model Context Protocol (MCP) connection. Depending on the permission you choose, they can also append or edit text. Access applies to all clients using this connection under your Mac account.</p>
+<p>These clients may send shared text, including folded sections, to their AI providers. The provider’s policies govern how it handles that text. Choose <strong>Off</strong> to stop future access through Margin. This cannot recall text already shared. <a href="https://github.com/iammuhammadamir/margin/blob/main/docs/agents.md">Review agent permissions</a>.</p>
+<h2>Sharing and retention</h2>
+<p>Margin does not send your notebook or Google account data to the developer or advertising services. It does not sell Google user data. Its use of Google data follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>After verifying a new backup, Margin permanently deletes older copies beyond the latest three. Interrupted cleanup may leave extra copies. Turn off Daily backup to pause automatic uploads. Cloud Backup → Account → Disconnect removes the local sign-in and account link. Drive copies remain until removed.</p>
+<p>To remove backups, use Google Drive settings → Manage apps → Margin (formerly Relay) → Options → Delete hidden app data. This permanently removes those copies. You can also revoke access in <a href="https://myaccount.google.com/connections">Google Account connections</a>.</p>
+<h2>This website and questions</h2>
+<p>These pages use no analytics or tracking scripts. GitHub Pages <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs visitor IP addresses for security</a>. For questions about the app, use the support email shown on the Google consent screen. Please keep your notes and credentials private.</p>
+</main>
+<footer><a href="https://iammuhammadamir.github.io/margin/">Home</a><a href="https://iammuhammadamir.github.io/margin/privacy.html">Privacy Policy</a><a href="https://iammuhammadamir.github.io/margin/terms.html">Terms of Service</a></footer>
+</body>
+</html>
