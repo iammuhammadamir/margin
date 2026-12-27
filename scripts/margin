@@ -12,7 +12,7 @@ if [[ -e "$target" || -L "$target" ]]; then
     fi
 fi
 if ! cmp -s "$source_app/$receipt" "$target/$receipt"; then
-    if pgrep -x Margin >/dev/null; then
+    if [[ "${1:-}" != --install-only ]] && pgrep -x Margin >/dev/null; then
         echo "Quit Margin, then run margin again to finish installation." >&2
         exit 1
     fi
